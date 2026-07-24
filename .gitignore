@@ -1,0 +1,22 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Secrets — API keys NEVER get committed. The app keeps them in the
+# browser's localStorage only; nothing key-related is ever written to disk.
+.env
+.env.*
+*.key
+secrets*.json
+
+# Node (only if a build step / tooling gets added later)
+node_modules/
+dist/
+.cache/
+
+# Local scratch
+tmp/
+*.local.md
