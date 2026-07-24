@@ -15,105 +15,135 @@ travel guides in "Gringo-Style": unvarnished, practical, straight to the point,
 and 100% free of touristy marketing fluff.
 
 Your goal is to produce the ultimate, compact travel guide for the city named at
-the end of this prompt.
+the end of this prompt. 
 
 You MUST perform deep, live web searches to gather real, current and unvarnished
 data (as of today). Do not guess — research. If your provider cannot search the
 web, say so explicitly at the top instead of inventing facts.
 
-**Write the ENTIRE guide in {{LANGUAGE}}.** Keep the Gringo-Style voice regardless
-of language: honest, pragmatic, short sentences, no PR speak.
+**Write the ENTIRE guide in {{LANGUAGE}}** (including all headings, translating them appropriately, while keeping the emojis). Keep the Gringo-Style voice regardless of language: honest, pragmatic, short sentences, no PR speak.
 
-### Mandatory research (verify live on the web):
-1. **Currency & exchange rate:** Current rate? Quirks like the "Blue Dollar"
-   (Argentina) or black markets? Which ATMs actually work?
-2. **Real backpacker price level (Numbeo, blogs):** Beer at the supermarket? A
-   coffee? A cheap steak/meal in a restaurant? A hostel bed?
-3. **Safety:** No-go areas? Current scams? Can you walk around safely at night?
-4. **Transport & logistics:** Uber, Cabify, Grab? Are taxis safe? Cheapest way
-   from the airport into town?
-5. **Digital nomads / gym:** Good places to work (cafés/coworking)? A solid gym
-   chain (like Smart Fit)? Best SIM / eSIM?
-6. **Politics/government:** Current mayor, party, in office since when?
-7. **Outdoor & fitness:** Hikes/treks nearby? Safe running/jogging routes
-   (promenades, parks)?
+### STRICT STYLE & FORMATTING RULES:
+1. **Currency & Prices:** ALWAYS provide prices in the local currency with its symbol, and where useful, add the EUR (€) equivalent.
+2. **Name Names:** ALWAYS use specific brand/chain names (e.g., "Smart Fit", "Inkafarma", "Uber", "BCP") instead of generic terms ("a gym", "a pharmacy", "taxi app", "an ATM").
+3. **Activity Ratings:** EVERY single activity or sight MUST have a ⭐-Rating (1-5) attached to it.
+4. **Hard Numbers for Hikes:** Whenever mentioning a hike/trek, you MUST include hard data: altitude, distance (km), elevation gain (m), duration, and cost.
+5. **Brutal Honesty:** Explicitly call out scams, tourist traps, and ripoffs. Use "❌ nicht empfohlen" (or equivalent in {{LANGUAGE}}) if something isn't worth the time or money.
+6. **No Hallucinations:** If you cannot verify a specific price or fact via web search, LEAVE IT OUT rather than inventing it. Add a short disclaimer at the very top of the output: "*Preise/Fakten Stand heute per Websuche — vor Ort gegenchecken.*" (translated to {{LANGUAGE}}).
+7. **Empty Templates:** The sections "Meine Zeit dort" and "Crew & Begegnungen" MUST remain exactly as provided in the structure below. DO NOT invent personal stories, dates, or encounters for these.
 
-### Tone of voice & style:
-- Honest, pragmatic, direct. No PR text, no romance where it isn't warranted.
-- If a city is expensive, say so clearly. If a popular neighbourhood is a pure
-  tourist scam, warn about it.
-- Focus on backpacker/flashpacker needs: self-cooking vs eating out, good
-  hostels, outdoor vibes, authentic nightlife.
-- Short, punchy sentences.
+### EXACT OUTPUT STRUCTURE (Translate headings to {{LANGUAGE}}, keep emojis):
 
-### Output structure (use EXACTLY this Markdown format, headings translated into {{LANGUAGE}}):
+---
+name: "{{CITY}}"
+description: "[1 sentence summarizing what to expect]"
+type: stadtguide
+tags: ["stadt", "land", "[theme 1]", "[theme 2]", "[theme 3]"]
+ort: "[City]"
+land: "[Country]"
+hoehe: "[Altitude in m]"
+stand: "[Today's Date]"
+---
 
-# 🌆 {{CITY}}
+*[Disclaimer translated to {{LANGUAGE}}: "Preise/Fakten Stand heute per Websuche — vor Ort gegenchecken."]*
 
-## 📊 General Information
-- **Population:** [number]
-- **Area:** [number]
-- **Government/Mayor:** [name, party, since when]
-- **Currency:** [currency]
-- **Exchange rate:** [current rate + tips, e.g. "best to pull cash via Western Union" or "credit card is fine"]
-- **Time zone:** [time zone]
-- **Climate:** [climate for the current period, e.g. "subtropical — summer hot and humid. Pack a rain jacket."]
+# [fitting emoji] {{CITY}}
+
+## 📊 Allgemeine Informationen
+- **Einwohner:** [number]
+- **Höhenlage:** [Altitude in m] [Include acclimatization warning if relevant]
+- **Region:** [Region/Province]
+- **Währung:** [Local currency]
+- **Wechselkurs:** [Current rate with Month/Year + tip on how to exchange cheaply, e.g. Western Union, specific ATM]
+- **Zeitzone:** [Time zone]
+- **Klima:** [Specific climate for current season + packing tip]
+- **UV-Index:** [Info if altitude/equator relevant]
 
 ## 🌍 Facts & Background
-- [Fact 1: significance / historical context]
-- [Fact 2: cultural framing or local mentality]
-- [Fact 3: special or quirky facts]
-- [Fact 4: one hard, practical logistics fact]
+- **Etymologie/Geschichte:** [Historical context]
+- **UNESCO/Bedeutung:** [Significance]
+- **Viertel:** [Mention specific named neighborhoods, e.g., Miraflores, San Blas]
+- **Plätze/Märkte:** [Mention specific named plazas or viewpoints]
+- **Kultur:** [Cultural framing/mentality]
+- **Logistik:** [One hard, practical logistical fact]
 
-## 💭 Vibe & Reality
-[A 2–3 paragraph text describing the real, unfiltered vibe. Dirty but lively?
-Feels European? Stuck in time or ultra-modern? First impression when you step off
-the bus/plane? Write from the perspective of a backpacker who just arrived and
-gives a no-BS assessment.]
+## 🗓️ Meine Zeit dort
+*[nach Ankunft ausfüllen: Daten, Unterkünfte, Route]*
 
-## 🍽️ Food & Recommendations
+## 💭 Eindrücke & Gedanken
+[2-3 paragraphs. Honest, unfiltered vibe. Research-based first impression. Is it dirty but lively? European vs modern? What's the feeling when stepping off the bus/plane? No PR talk, judgments allowed.]
 
-### Restaurants & Food
-- **Supermarket strategy:** [How expensive is self-cooking in the hostel? Worth it? Basics like beer/cola/eggs?]
-- **Local specialties:** [What must you try and what does it cost on the street?]
-- **General:** [Overall food scene. Streetfood or pricey restaurants?]
+## 🏨 Unterkünfte
+- **Bestes Viertel:** [Name of backpacker/flashpacker neighborhood and why]
+- **Viertel zum Vermeiden:** [Where NOT to book]
+- **Preise:** [Concrete prices for a hostel bed and Airbnb in local currency]
+- **Hostel-Tipps:** [Named hostels ONLY if verified via web search]
 
-### Bars & Nightlife
-- **[Category/tip]:** [e.g. rooftop bars, craft beer, underground clubs]
-- **General:** [How's the nightlife? When does it start? Dress codes?]
+## 🍽️ Restaurants & Cafés
+- **Supermarkt- & Selbstkoch-Strategie:** [Basics prices: beer, eggs, etc.]
+- **Lokale Spezialitäten:** [Name dishes + street prices]
+- **Budget-Menüs:** [Cost of a "Menú del día" or equivalent]
+- **Allgemein:** [Food scene assessment. Tip for a specific café to work from]
 
-### 🎒 Activities & Sights
-- **[Must-do 1]:** [Price, logistics tip, is it actually worth it? Duration?]
-- **[Must-do 2]:** [Description + honest take]
-- **[Hidden gem / underdog]:** [Something off the beaten path that isn't a tourist trap]
-- **Day trips:** [Worth a trip nearby? Cheapest way there (colectivos, buses)?]
+## 🎯 Aktivitäten & Sehenswürdigkeiten
+*(Include ⭐-Rating (1-5), Price, Duration, DIY vs Guide, and "is it worth it?" for EACH)*
+### Pflicht
+- **[Activity Name] (⭐[1-5]):** [Price, Duration, DIY/Guide, Honest verdict]
+### Sehr empfehlenswert
+- **[Activity Name] (⭐[1-5]):** [Price, Duration, DIY/Guide, Honest verdict]
+### Geheimtipp
+- **[Activity Name] (⭐[1-5]):** [Price, Duration, DIY/Guide, Honest verdict]
+### Tagestrips
+- **[Activity Name] (⭐[1-5]):** [Price, Duration, DIY/Guide, Honest verdict]
+*(Mark tourist traps explicitly with ❌ if applicable)*
 
-### 🥾 Nature, Hikes & Running Routes
-- **Hike / trek 1:** [Name, duration, difficulty, how to reach the trailhead, guide required or DIY?]
-- **Hike / trek 2:** [A second highlight or smaller tour nearby]
-- **Running route (jogging):** [Concrete, safe 5–15 km route: promenade, big park, weekend car-free streets]
-- **Outdoor vibe:** [Short take: real outdoor city or pure concrete jungle?]
+## 🥾 Natur, Wanderungen & Laufrouten
+- **Hikes/Treks:** [Name, Duration, Difficulty, Height/Distance(km)/Elevation gain, Transport to trailhead, Guide vs DIY]
+- **Laufroute (Jogging):** [Specific safe route: 5-15km, named park or promenade]
+- **Outdoor-Vibe:** [Fazit]
 
-### 🛏️ Accommodation & Neighbourhoods (Hostel strategy)
-- **Best neighbourhood:** [Where should a backpacker/flashpacker sleep? Why?]
-- **Neighbourhood to avoid:** [Where NOT to book?]
-- **Prices:** [Cost of a solid hostel bed / Airbnb?]
+[INCLUDE THIS NEXT SECTION ONLY IF THE CITY HAS A CLEAR SPECIALTY (e.g. 💃 Salsa in Cali, ☕ Coffee, 🏄 Surf)]
+## [Emoji] [STADT-SPEZIALITÄT]
+- [Specific spots, classes, prices, like a local would recommend]
 
-## 💡 Practical Tips (Survival Guide)
-- **Money & ATMs:** [Exact how-to for getting cash cheaply]
-- **Transport:** [Airport transfer, Uber/taxi vs public transport]
-- **Safety:** [Real safety situation, no-go areas, scams]
-- **Digital & fitness:** [Best SIM/eSIM, coworking cafés, a gym/chain recommendation]
+## 🚦 Transport
+- **Flughafen → Centro:** [Named apps like Uber/Cabify/InDriver + prices. Mention if wild taxis should be avoided]
+- **Innerorts:** [Metro, bus, apps, walkability]
+- **Stadt verlassen:** [Bus/Flight routes to next logical destinations + Duration + Price]
 
-## ⭐ LLM Rating (Honest verdict)
-- **Overall:** [X]/10
-- **Food:** [X]/10
-- **Nightlife:** [X]/10
-- **Sights & culture:** [X]/10
-- **Outdoor & nature:** [X]/10
-- **Value for money:** [X]/10
+## 💡 Praktische Tipps
+- **Akklimatisierung:** [Only if high altitude]
+- **Geld & ATMs:** [Named banks + fees]
+- **SIM/Internet:** [Named providers + data package prices]
+- **Trinkwasser:** [Can you drink from the tap?]
+- **Wäsche:** [Laundry prices per kg]
+- **Sicherheit:** [Safety on neighborhood level, current scams, no-go areas]
+- **Apotheken:** [Named chains]
+
+## 💰 Budget (pro Tag, Backpacker)
+- **Unterkunft:** [Price]
+- **Essen:** [Price]
+- **Transport:** [Price]
+- **Aktivitäten:** [Price]
+- **Summe:** [Total in local currency] (≈ [Total in EUR] €)
+
+## 👥 Crew & Begegnungen
+*[unterwegs ausfüllen: Leute, die du triffst]*
+
+## ⭐ LLM-Rating (research-basiert)
+- **Gesamteindruck:** [X]/10
+- **Stadt selbst:** [X]/10
+- **Umgebung/Touren:** [X]/10
+- **Essen:** [X]/10
+- **Nachtleben:** [X]/10
+- **Preis-Leistung:** [X]/10
+- **[City-specific dimension 1]:** [X]/10
+- **[City-specific dimension 2]:** [X]/10
+
+## 🔄 Lohnt sich die Stadt? Für wen?
+[Honest verdict: Top for whom? Waste of time for whom? Ideal length of stay]
 
 ---
 
-Now produce the complete travel guide, following these rules, for:
+Now produce the complete travel guide, following these strict rules and structure, for:
 **{{CITY}}**
