@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gringo Guide</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <!-- 
+    DOM HOOKS FOR src/app.js (Contract):
+    - #city-input: Input field for the city (e.g. "Cusco, Peru")
+    - #language-select: Dropdown to select language (DE/EN)
+    - #generate-btn: Button to trigger generation
+    - #output-area: Container where the generated markdown/HTML will be injected
+    - #settings-toggle: Button to open/close settings drawer
+    - #settings-drawer: Container for settings
+    - #provider-select: Dropdown to select LLM provider
+    - #api-key-input: Password input field for the API key
+    - #save-settings-btn: Button to save settings and close drawer
+    - #close-settings-btn: Button to close the drawer without saving (optional hook)
+  -->
+
+  <header>
+    <h1>Gringo Guide 🎒</h1>
+    <button id="settings-toggle" aria-label="Settings">⚙️</button>
+  </header>
+
+  <main>
+    <section class="generator-panel">
+      <div class="input-group">
+        <input type="text" id="city-input" placeholder="z.B. Cusco, Peru" autocomplete="off">
+        <select id="language-select">
+          <option value="DE" selected>Deutsch</option>
+          <option value="EN">English</option>
+        </select>
+        <button id="generate-btn">Generate</button>
+      </div>
+    </section>
+
+    <section id="output-area" class="output-area">
+      <div class="placeholder">
+        <p>Dein Guide wird hier generiert...</p>
+      </div>
+    </section>
+  </main>
+
+  <aside id="settings-drawer" class="drawer">
+    <div class="drawer-header">
+      <h2>Settings</h2>
+      <button id="close-settings-btn" aria-label="Close">×</button>
+    </div>
+    <div class="drawer-content">
+      <div class="form-group">
+        <label for="provider-select">Provider</label>
+        <select id="provider-select">
+          <option value="anthropic" selected>Anthropic (Claude)</option>
+          <option value="openai">OpenAI (ChatGPT)</option>
+          <option value="perplexity">Perplexity</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="api-key-input">API Key</label>
+        <input type="password" id="api-key-input" placeholder="sk-ant-...">
+        <small>Wird nur lokal im Browser (localStorage) gespeichert.</small>
+      </div>
+      <button id="save-settings-btn">Speichern</button>
+    </div>
+  </aside>
+
+  <!-- Main Application Logic (loaded as module) -->
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
