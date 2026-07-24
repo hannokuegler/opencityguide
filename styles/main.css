@@ -211,3 +211,20 @@ button:hover {
     border-left: none;
   }
 }
+
+@media print {
+  header, .generator-panel, .drawer, #settings-toggle, .export-actions {
+    display: none !important;
+  }
+  body, main {
+    background: white;
+    color: black;
+    padding: 0;
+    margin: 0;
+  }
+  .output-area {
+    border: none;
+    padding: 0;
+    overflow: visible;
+  }
+}
